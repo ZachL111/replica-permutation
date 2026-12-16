@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+ReplicaPermutation.lean
+'ReplicaPermutation.partition_entropy_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReplicaPermutation.third_bound_redundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReplicaPermutation.replica_permutation_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReplicaPermutation.low_word_return_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReplicaPermutation.margin_monotone_in_B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReplicaPermutation.exact_A17338_full_margins' does not depend on any axioms
+'ReplicaPermutation.exact_A17339_full_margins' does not depend on any axioms
+'ReplicaPermutation.exact_12_7_universal_u36_35' does not depend on any axioms
+
+CoupledSkipping.lean
+'CoupledSkipping.residual_rearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSkipping.psi_regime_below_xi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSkipping.psi_regime_middle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSkipping.psi_monotone_in_xi_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSkipping.psi_monotone_in_xi_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledSkipping.two_experiment_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BlendCoefficients.lean
+'BlendCoefficients.three_way_blend_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlendCoefficients.suffix_abel_residual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlendCoefficients.generalized_c_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlendCoefficients.low_gain_monotone_in_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ContactAssembly.lean
+'ContactAssembly.growing_kappa_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAssembly.bounded_kappa_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAssembly.exact_contact_A17338' does not depend on any axioms
+'ContactAssembly.exact_contact_A17339' does not depend on any axioms
+
+All selected deductions checked.

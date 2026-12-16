@@ -1,0 +1,70 @@
+==============================================================================
+EXACT RATIONAL VERIFICATION FOR r_3(N) <= N exp(-c (log N)^{1/3.7338 - eps})
+==============================================================================
+==============================================================================
+PART 1: REPLICA-PERMUTATION COUPLING IDENTITIES & FINITE-STATE CHECKS
+==============================================================================
+[PASS] Replica-permutation lambda_2 upgrade at rho=1:
+       Gibbs-proxy ceiling = 0.647181, replica-permutation bound = 0.713084 (gain +0.065903)
+       chosen lambda_2 = 0.71308, lambda_2 * c = 1.331248 < 2
+[PASS] Exact finite-state diag5_posB1 (n=4, l=2): identities exact (==), G_shuf>=0.59773 > B1<=+0.01121, E_Z[D]>=1.00356 > B2<=+0.94499
+[PASS] Exact finite-state diag4 (n=3, l=3): identities exact (==), G_shuf>=0.85991 > B1<=-0.06648, E_Z[D]>=1.54003 > B2<=+1.39839
+[PASS] Exact finite-state parity_asym (n=3, l=3): identities exact (==), G_shuf>=0.37013 > B1<=-0.94964, E_Z[D]>=0.62518 > B2<=+0.55884
+[PASS] Exact finite-state poisoned_mix (n=3, l=3): identities exact (==), G_shuf>=0.54930 > B1<=-0.71670, E_Z[D]>=0.95477 > B2<=+0.82896
+
+==============================================================================
+PART 2: UNCONDITIONAL < 1/3.7338, SHOWCASE < 1/3.7339, AND PAYOFF CURVE
+==============================================================================
+[PASS] Main physical theorem (rho=1, A_0 = 1.7338, exponent < 1/3.7338)
+       A_0=1.7338 (1/(2+A_0)=0.2678236), t=1.133103, c=1.866899, nu<=0.133101, l2=0.71308 < 0.713084
+       H_bar=2.0023440... | hi=2.0023500 (+0.0000059) | inf Psi_bar=2.0023500 (+0.0000059) | inf G_bar>=2.0023460 (+0.0000020)
+       c0_bar=0.42822 | tail(4)>=2.40664 (slope>=0.34371)
+[PASS] Main contact assembly (A_0 = 1.7338)
+       t+4*delta=1.665903 < R=1.7300 < A_0=1.7338
+       bounded LHS>=2.0000007 > c_0=2.0000005 | growing LHS>=2.0000017 > c_0=2.0000005
+[PASS] Companion showcase (rho=1, A_0 = 1.7339, exponent < 1/3.7339)
+       A_0=1.7339 (1/(2+A_0)=0.2678164), t=1.133080, c=1.866950, nu<=0.133060, l2=0.71310 < 0.713171
+       H_bar=2.0023937... | hi=2.0024500 (+0.0000562) | inf Psi_bar=2.0024500 (+0.0000562) | inf G_bar>=2.0024849 (+0.0000912)
+       c0_bar=0.42823 | tail(4)>=2.40580 (slope>=0.34308)
+[PASS] Companion contact assembly (A_0 = 1.7339, c_0=2.000001, c_1=10^7, t_bdd=1.00001)
+       t+4*delta=1.665880 < R=1.7300 < A_0=1.7339
+       bounded LHS>=2.0000160 > c_0=2.0000010 | growing LHS>=2.0000260 > c_0=2.0000010
+[PASS] Payoff curve rho = 3/4 (A_0 = 1.7268, theta = 0)
+       A_0=1.7268 (1/(2+A_0)=0.2683267), t=1.102453, c=1.897549, nu<=0.136601, l2=0.74361 < 0.743612
+       H_bar=2.0000036... | hi=2.0000500 (+0.0000463) | inf Psi_bar=2.0000500 (+0.0000463) | inf G_bar>=2.0000338 (+0.0000302)
+       c0_bar=0.44423 | tail(4)>=2.28942 (slope>=0.28807)
+[PASS] Payoff curve rho = 1/2 (A_0 = 1.7202, theta = 0)
+       A_0=1.7202 (1/(2+A_0)=0.2688027), t=1.069953, c=1.930049, nu<=0.139901, l2=0.78483 < 0.784836
+       H_bar=2.0000037... | hi=2.0000850 (+0.0000812) | inf Psi_bar=2.0000850 (+0.0000812) | inf G_bar>=2.0000384 (+0.0000347)
+       c0_bar=0.43279 | tail(4)>=2.29459 (slope>=0.28113)
+[PASS] Payoff curve rho = 1/4 (A_0 = 1.7145, theta = 0)
+       A_0=1.7145 (1/(2+A_0)=0.2692152), t=1.035690, c=1.964312, nu<=0.142751, l2=0.82709 < 0.827098
+       H_bar=2.0000038... | hi=2.0000300 (+0.0000261) | inf Psi_bar=2.0000300 (+0.0000261) | inf G_bar>=2.0000100 (+0.0000061)
+       c0_bar=0.42403 | tail(4)>=2.25557 (slope>=0.27590)
+
+==============================================================================
+PART 3: EXACT 12/7 PHYSICAL LIST-PRICE THEOREM (u <= 36/35, rho in [0, 1/5])
+==============================================================================
+[PASS] Universal 12/7 boundary (A=12/7, nu=1/7, t_0=36/35, c=69/35, theta=0):
+       B_0=288/119 (2.420168), l2=0.833 < 5/6, 2s/B_0=17/36 < l1s=0.473
+       inf_{u>=0} Psi_bar(xi+u) = 2.0007078 > 2.0007
+       alp_bar(18/7) = 0.500676 > 1/2, 3*alp_min = 1.253550 > 1,
+       ridge slope 1/3 - L_bar = 0.099581 > 0, (3/2)*(1 - L_bar) = 1.149372 > 1.149
+[PASS] Theorem 3 witness (all rho in [0, 1/5], A_0 = 1.7145, t = 36/35 + 1/20000, c = 69/35)
+       A_0=1.7145 (1/(2+A_0)=0.2692152), t=1.028621, c=1.971428, nu<=0.142857, l2=0.83300 < 0.833292
+       H_bar=2.0000972... | hi=2.0002142 (+0.0001170) | inf Psi_bar=2.0002142 (+0.0001170) | inf G_bar>=2.0003214 (+0.0002242)
+       c0_bar=0.42342 | tail(4)>=2.22832 (slope>=0.27324)
+[PASS] Short-slot interpolation verified across all rho in [0, 1/5]: 36/(35*t_sh) = 0.9999513 < 1
+
+==============================================================================
+PART 4: ADVERSARIAL NEGATIVE CONTROLS
+==============================================================================
+[PASS] Negative control rejected at [l2 < l2_cap]: lambda_2 = 0.71309 > 2*(s - nu)/t
+[PASS] Negative control rejected at [l2 < l2_cap]: old Gibbs-proxy cap rejects lambda_2 = 0.71308
+[PASS] Negative control rejected at [B0 > Bmin]: A_0 = 1.7337 violates B0 > Bmin at fixed tuple
+[PASS] Negative control rejected at [psi_min > Hbar]: Delta_1 = 2.00300 violates Psi_bar > H_bar
+[PASS] Negative control rejected at [low_tile > Hbar]: w2_2 = 0.2380 violates G_bar > H_bar low tiling margin
+[PASS] Negative control rejected at [bdd_lhs > c0]: c_0 = 2.0000010 exceeds bounded-kappa LHS at A_0 = 1.7338
+[PASS] Negative control rejected at [hi > Hbar]: Theorem 3 witness with t = 36/35 + 1/5000, Bmin = 2.4203 fails hi > Hbar
+
+PASS
